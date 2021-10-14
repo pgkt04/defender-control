@@ -31,5 +31,5 @@ Or alternatively click [here](https://github.com/pgkt04/defender-control/release
 If you are interested in how I developed this program check out the writeup [here](https://github.com/pgkt04/defender-control/blob/main/Writeup.md).
 
 ## TO-DO
-[x] Test on Windows 11  
-[ ] Build an interface
+- [x] Test on Windows 11  
+- [ ] Build an interface
